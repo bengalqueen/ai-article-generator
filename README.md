@@ -65,6 +65,5 @@ Since this project has no build step, you can run it directly:
 └── README.md        # Project documentation
 ```
 
-## Author
 
-Built as part of a technical assignment demonstrating automation workflow design and frontend integration skills.
+
